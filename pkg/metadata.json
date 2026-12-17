@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Category": "",
+        "Description": "Native Qt6/NVDEC zero-copy shared-decoder video wallpaper for minimal RAM usage",
+        "Icon": "preferences-desktop-wallpaper",
+        "Id": "custom.lowram.video",
+        "License": "GPLv3",
+        "Name": "Low-RAM Video Wallpaper",
+        "Version": "1.0.0"
+    },
+    "Keywords": [
+        "video",
+        "wallpaper"
+    ],
+    "X-KDE-ParentApp": "org.kde.plasmashell",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
